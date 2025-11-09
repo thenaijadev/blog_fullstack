@@ -1,0 +1,39 @@
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Flutter
+blog/.dart_tool/
+blog/.flutter-plugins
+blog/.flutter-plugins-dependencies
+blog/.packages
+blog/.pub-cache/
+blog/.pub/
+blog/build/
+blog/.metadata
+
+# NestJS
+blog_backend/node_modules/
+blog_backend/dist/
+blog_backend/.env
+blog_backend/blog.db
+blog_backend/*.log
+blog_backend/npm-debug.log*
+blog_backend/yarn-debug.log*
+blog_backend/yarn-error.log*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Other
+todo_list/
+
